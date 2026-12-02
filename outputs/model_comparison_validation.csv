@@ -1,0 +1,6 @@
+Model,MAE (USD),RMSE (USD),R2,train R2,train MAE,fit seconds
+Baseline: always the training mean,180.9654,262.2116,-0.0,,,
+Baseline: always the training median,162.983,277.2967,-0.1184,,,
+Decision Tree,86.0186,157.6481,0.6385,0.7486,71.0807,4.1502
+Random Forest,65.0184,127.8703,0.7622,0.9611,25.2125,155.8676
+Gradient Boosting,64.2698,122.6063,0.7814,0.9091,43.4558,36.4985

@@ -1,0 +1,9 @@
+Removed group,MAE (USD),RMSE (USD),R2,RMSE change,R2 change
+(none: full model),64.2698,122.6063,0.7814,0.0,0.0
+"size (guests, bedrooms, beds, baths)",75.7798,145.6468,0.6915,23.0405,-0.0899
+"location (coordinates, distances, areas)",68.7926,129.586,0.7558,6.9796,-0.0256
+amenities,65.024,123.163,0.7794,0.5567,-0.002
+reviews and ratings,63.8233,122.4296,0.782,-0.1767,0.0006
+host profile and portfolio,64.1291,122.7495,0.7808,0.1432,-0.0005
+availability and stay rules,68.2511,128.5131,0.7598,5.9068,-0.0216
+listing text (title and description),64.6103,123.0435,0.7798,0.4372,-0.0016
